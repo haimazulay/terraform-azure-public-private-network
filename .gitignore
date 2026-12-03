@@ -5,3 +5,7 @@
 crash.log
 .terraform.lock.hcl
 .env
+
+# Local variable values (subscription id etc.)
+*.tfvars
+!*.tfvars.example

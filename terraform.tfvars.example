@@ -1,0 +1,3 @@
+subscription_id     = "<your-azure-subscription-id>"
+resource_group_name = "rg-network-lab"
+location            = "West Europe"

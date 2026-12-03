@@ -78,6 +78,12 @@ NSG: nsg-private
 
 ## 🚀 Deploy
 
+Copy the example variables file and set your own subscription ID (the real `terraform.tfvars` is git-ignored):
+
+```bash
+cp terraform.tfvars.example terraform.tfvars
+```
+
 ```bash
 terraform fmt
 terraform init
